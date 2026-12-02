@@ -8,6 +8,7 @@ alias editor=vim
 alias dock="defaults write com.apple.com autohide-delay -flout 0; killall Dock"
 alias hidefiles='defaults write com.apple.finder AppleShowAllFiles NO; killall Finder /System/Library/CoreServices/Finder.app'
 alias showfiles='defaults write com.apple.finder AppleShowAllFiles YES; killall Finder /System/Library/CoreServices/Finder.app'
+alias neofetch="fastfetch"
 alias k="kubectl"
 alias kg="kubectl get"
 alias kgp="kubectl get pods"
@@ -58,6 +59,14 @@ function parse_git_branch {
 
   echo " $(tput setaf $color)(${ref})$(tput sgr0) "
 }
+
+# Darens Workbench exports (only where the workbench is cloned to ~/src)
+if [ -d ~/src/darens-workbench ]; then
+  export WORKBENCH=~/src/darens-workbench
+  export WORKLOG_DIR=~/src/work
+  export KNOWLEDGE_DIR=~/src/kb
+fi
+
 
 # Bash History Configuration
 export HISTTIMEFORMAT="%F %T "
