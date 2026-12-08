@@ -37,6 +37,7 @@ alias venv="python3 -m venv"
 alias psrc="source venv/bin/activate"
 alias wp="watch kubectl get po"
 alias ccusage="bunx ccusage > ~/token_usage.txt"
+alias netdrive="cd /Volumes/Documents/Professional_Documents/Signifyd/"
 [[ $- != *i* ]] && return
 
 function parse_git_branch {
